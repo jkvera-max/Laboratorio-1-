@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Columnas Anidadas - Práctica 6 (Jersson Vera)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Práctica 6 - Columnas Anidadas</h1>
+    <p>Alumno: JERSSON KEVIN VERA RIVAS · Asignatura: Aplicación de Tecnologías Web · NRC: 29309</p>
+  </header>
+
+  <section class="grid-container" style="grid-template-columns:1fr 1fr;">
+    <!-- Columna 1 con subgrid de 2 -->
+    <div class="col">
+      <h3>Columna 1</h3>
+      <div class="subgrid-2" style="margin-top:10px;">
+        <div class="col">1A</div>
+        <div class="col">1B</div>
+      </div>
+    </div>
+
+    <!-- Columna 2 con dos niveles (2 y 3 columnas) -->
+    <div class="col">
+      <h3>Columna 2</h3>
+      <div class="subgrid-2" style="margin-top:10px;">
+        <div class="col">2A</div>
+        <div class="col">2B</div>
+      </div>
+      <div class="subgrid-3" style="margin-top:10px;">
+        <div class="col">2C</div>
+        <div class="col">2D</div>
+        <div class="col">2E</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>Columnas anidadas (subgrids)</p>
+  </footer>
+</body>
+</html>

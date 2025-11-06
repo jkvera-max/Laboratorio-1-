@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Offseting - Práctica 4 (Jersson Vera)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Práctica 4 - Offseting (Espaciado manual)</h1>
+    <p>Alumno: JERSSON KEVIN VERA RIVAS · Asignatura: Aplicación de Tecnologías Web · NRC: 29309</p>
+  </header>
+
+  <section class="grid-container grid-12">
+    <!-- Fila 1: una columna desplazada -->
+    <div class="col offset-2-span-4">Inicio 2 · Span 4</div>
+
+    <!-- Fila 2: una columna desplazada distinta -->
+    <div class="col offset-4-span-6">Inicio 4 · Span 6</div>
+
+    <!-- Fila 3: dos columnas -->
+    <div class="col offset-3-span-8">Inicio 3 · Span 8</div>
+    <div class="col" style="grid-column: 2 / span 3;">Inicio 2 · Span 3</div>
+  </section>
+
+  <footer class="site-footer">
+    <p>Offset con clases offset- (y ajustes responsivos)</p>
+  </footer>
+</body>
+</html>
